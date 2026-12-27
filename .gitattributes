@@ -1,0 +1,9 @@
+# Normalize line endings
+* text=auto eol=lf
+# Only addons/ is downloaded by the Godot Asset Library / Asset Store
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/README.md export-ignore
+/icon.png export-ignore
+/icon.svg export-ignore
+/.github export-ignore
